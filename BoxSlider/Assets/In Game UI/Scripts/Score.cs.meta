@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 803db590419eb284bb12141a117a83d8
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - currentTimeText: {fileID: 7736437253869200294, guid: 5c7a709fe11dc844c9dd72e82b1c8aea, type: 3}
+  - scoreTime: {fileID: 1911551324650585663, guid: e2f7e60db27ee6347a27a434918a87e3, type: 3}
+  - PlayerPosition: {fileID: 1454917303418548361, guid: 9557711a218c26d49b7194eead33aeda, type: 3}
+  - ScoreLvlRestart: {fileID: 462179519295588747, guid: c93fe38ea557aff4aa88cf0d9c8a018c, type: 3}
+  - TextLvlRestart: {fileID: 5484724671564629067, guid: 10504fb1cfd824949ba59250171c1583, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: 717f12abcadddac4395f559457a03d35
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - StopFollow: {fileID: 6627086057054202719, guid: edde2a19ab2a1574fa95d8779155258d, type: 3}
+  - completeLevelUI: {fileID: 6960339726751416453, guid: b55ce294d1e1c214985b90cbba8fb325, type: 3}
+  - ScoreLevelUI: {fileID: 6705979958307208473, guid: 99f8833aadf878049b222de80ec86c7c, type: 3}
+  - InGameScore: {fileID: 3007999759195552552, guid: 27671b38be5ee14489607e900547a138, type: 3}
+  - PauseMenu: {fileID: 2271931806905687594, guid: 39151fc2e80b6a144919873b63385532, type: 3}
+  - player: {fileID: 1454917303418548356, guid: 9557711a218c26d49b7194eead33aeda, type: 3}
+  - deadPlayer: {fileID: 2828627000729066315, guid: 302b6e753a5bba24990df0300a7e2af1, type: 3}
+  - Score: {fileID: 1911551324650585661, guid: e2f7e60db27ee6347a27a434918a87e3, type: 3}
+  - HighScore: {fileID: 3671193243175822721, guid: db6d460e20a9518408f68cead5b9967e, type: 3}
+  - HighScoreTime: {fileID: 2292722947760961362, guid: 8849b852a7af7b34e98003cd63fc7400, type: 3}
+  - groundPhyMat: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

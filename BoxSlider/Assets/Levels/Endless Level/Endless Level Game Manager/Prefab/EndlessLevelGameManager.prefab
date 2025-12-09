@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2693981693454458062
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2693981693454458060}
+  - component: {fileID: 2693981693454458061}
+  - component: {fileID: 2693981693454458065}
+  m_Layer: 0
+  m_Name: EndlessLevelGameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2693981693454458060
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2693981693454458062}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2693981693454458061
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2693981693454458062}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d36438874f83044e8c6090f1f1eca47, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  StopFollow: {fileID: 0}
+  completeLevelUI: {fileID: 0}
+  ScoreLevelUI: {fileID: 0}
+  InGameScore: {fileID: 0}
+  PauseMenu: {fileID: 0}
+  player: {fileID: 0}
+  deadPlayer: {fileID: 2828627000729066315, guid: 302b6e753a5bba24990df0300a7e2af1, type: 3}
+  Score: {fileID: 0}
+  HighScore: {fileID: 0}
+  HighScoreTime: {fileID: 0}
+  groundPhyMat: {fileID: 13400000, guid: afe164893f632724cbc59c257e6465e3, type: 2}
+--- !u!114 &2693981693454458065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2693981693454458062}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5ab97fdd3aa1d44ab64dfcb6f202536, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  playerActiveSpeed: {fileID: 0}
+  ToggleDefaut: {fileID: 0}
+  Toggle: {fileID: 0}
+  Toggle2: {fileID: 0}
+  ToggleOnOffDefaut: 0
+  ToggleOnOff: 0
+  ToggleOnOff2: 0
