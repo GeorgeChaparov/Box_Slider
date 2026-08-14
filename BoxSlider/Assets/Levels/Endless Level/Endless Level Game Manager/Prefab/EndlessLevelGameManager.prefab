@@ -45,6 +45,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2d36438874f83044e8c6090f1f1eca47, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  deadSound: {fileID: 8300000, guid: 4cc74722ab3001746a108a49a0e916f3, type: 3}
   StopFollow: {fileID: 0}
   completeLevelUI: {fileID: 0}
   ScoreLevelUI: {fileID: 0}

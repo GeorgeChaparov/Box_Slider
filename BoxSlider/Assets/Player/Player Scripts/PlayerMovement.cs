@@ -8,6 +8,8 @@ public class PlayerMovement : MonoBehaviour
     public Rigidbody rb;
     public Transform playerTransform;
 
+    [SerializeField] private AudioClip jumpSound;
+
     [SerializeField] private float forwardForce = 4000f;
     [SerializeField] private float sidwaysForce = 30f;
 
@@ -202,6 +204,7 @@ public class PlayerMovement : MonoBehaviour
     IEnumerator JumpAction(InputAction.CallbackContext context)
     {
         playerAnimator.SetBool("Jump", true);
+        AudioSource.PlayClipAtPoint(jumpSound, playerAnimator.transform.position);
 
         yield return new WaitForSeconds(0.04f);
 

@@ -7,6 +7,8 @@ using System;
 
 public class GameManagerClass : MonoBehaviour
 {
+    [SerializeField] protected AudioClip deadSound;
+
     [SerializeField] protected CameraFollowPlayer StopFollow;
     [SerializeField] protected GameObject completeLevelUI;
     [SerializeField] protected Animator ScoreLevelUI;
@@ -73,6 +75,8 @@ public class GameManagerClass : MonoBehaviour
         player.GetComponent<Rigidbody>().AddForce(new Vector3(0, 0, 30f), ForceMode.Impulse);
         groundPhyMat.dynamicFriction = 0.75f;
         groundPhyMat.bounciness = 0.2f;
+
+        AudioSource.PlayClipAtPoint(deadSound, player.transform.position);
 
         StartCoroutine(SpawnDeadPlayerAfterDead(timeToWaitBeforeSpawningDeadPlayer));
         StopFollow.gameOver = true;

@@ -4,6 +4,7 @@ MonoImporter:
   externalObjects: {}
   serializedVersion: 2
   defaultReferences:
+  - deadSound: {fileID: 8300000, guid: 4cc74722ab3001746a108a49a0e916f3, type: 3}
   - StopFollow: {fileID: 6627086057054202719, guid: edde2a19ab2a1574fa95d8779155258d, type: 3}
   - completeLevelUI: {fileID: 6960339726751416453, guid: b55ce294d1e1c214985b90cbba8fb325, type: 3}
   - ScoreLevelUI: {fileID: 6705979958307208473, guid: 99f8833aadf878049b222de80ec86c7c, type: 3}
